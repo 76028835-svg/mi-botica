@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: cursive, Helvetica, sans-serif;
+}
+.main-header {
+  width: 100%;
+  background-color: #dbd6e4;
+  color: rgb(82, 35, 212);
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+.main-header .logo {font-weight: bold; font-size: 1.2rem;}
+.main-nav a {color: rgb(99, 155, 187); text-decoration: none; margin-left: 12px; font-size: 0.95rem;}
+.main-nav a:hover {text-decoration: underline;}
+.hero { background-image: url("img3.jpg")}
+.hero {background-color: #e2d3e0f5; padding: 60px 20px; text-align: center;}
+.hero h1 {font-size: 2rem; margin-bottom: 12px;}
+.hero p {font-size: 1rem; max-width: 600px; margin: 0 auto 20px auto; color: #333;}
+.hero button {padding: 10px 20px; border: none; background-color: #cedfda; color: rgb(78, 99, 70); border-radius: 4px; font-size: 1rem; cursor: pointer;}
+.hero button:hover {opacity: 0.9;}
+.servicios {
+    background-image: url("foto.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 40px 20px;
+}
+.servicios h2 {text-align: center; margin-bottom: 24px; font-size: 1.6rem;}
+.cards-container {display: flex; flex-wrap: wrap; gap: 20px; max-width: 1000px; margin: 0 auto; justify-content: center;}
+.card {background-color: #dce8ea; border: 1px solid #73a19e; border-radius: 8px; width: 280px; padding: 20px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.08);}
+.card h3 {margin-bottom: 10px; font-size: 1.2rem;}
+.card p {font-size: 0.9rem; color: #c27979;}
+.card img {max-width: 100%; height: auto; margin-bottom: 10px;}
+.contacto {
+    background-image: url("img2.jpg"); /* Cambia este nombre por tu imagen */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 40px 20px;
+}
+.contacto h2 {text-align: center; margin-bottom: 24px; font-size: 1.6rem;}
+.contact-form {max-width: 400px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;}
+.contact-form input, .contact-form textarea {padding: 10px; border-radius: 4px; border: 1px solid #bbb; font-size: 0.9rem;}
+.contact-form button {padding: 10px; border: none; background-color: #c6d2db; color: rgb(64, 114, 165); border-radius: 4px; font-size: 1rem; cursor: pointer;}
+.contact-form button:hover {opacity: 0.9;}
+.estado-envio {margin-top: 10px; min-height: 20px; text-align: center; font-size: 0.9rem; color: #333; font-weight: bold;}
+.main-footer {background-color: #bb9abb; color: rgb(52, 106, 143); text-align: center; padding: 20px; font-size: 0.8rem;}
+@media (max-width: 600px) {.main-header {flex-direction: column; gap: 10px; text-align: center;} .cards-container {flex-direction: column; align-items: center;} .card {width: 100%; max-width: 320px;}}
+/* Estilos para la sección de video */
+.video-container {
+    background-color: #e1d7e3; /* Un color de fondo claro para que destaque */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Reglas clave: Limitar el ancho del reproductor de video */
+.video-control {
+    /* Establece un ancho máximo, por ejemplo, 800 píxeles */
+    max-width: 450px; 
+   
+    /*limita la altura maxima del reproductor */
+    max-height: 600px;
+    
+    /* Centra el contenedor del video en la página */
+    margin: 0 auto; 
+    
+    /* Un sombreado ligero para que el reproductor de video se vea más profesional */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    
+    border-radius: 8px; /* Bordes redondeados */
+    overflow: hidden; /* Asegura que no se salgan elementos */
+}
+
+/* Opcional: Estilo para el título de la sección de video */
+.video-container h2 {
+    margin-bottom: 24px;
+    font-size: 1.8rem;
+    color: #44113f; /* Un color de marca para el título */
+}
+
+/* ========== RESETEO BÁSICO ========== */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+/* ========== SECCIÓN MARCA PERSONAL ========== */
+#marca-personal {
+background: linear-gradient(135deg, #bfb3be, #cbafbb);
+padding: 20px 10px;
+}
+/* Título principal: nombre del estudiante */
+.nombre {
+font-size: 2rem;
+font-weight: bold;
+color: #0a060a;
+text-align: center;
+letter-spacing: 3px;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+/* Slogan profesional */
+.slogan {
+font-size: 22px;
+color: #7e2ac9;
+text-align: center;
+font-style: italic;
+
+margin-bottom: 30px;
+}
+/* Tarjeta de identidad */
+.card-identidad {
+    background-color: #d4b3d3;
+    width: 350px;
+    max-width: 90%;
+    margin: 20px auto; /* Aumenta el margen superior para separarlo del slogan */
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #670f6f;
+    box-shadow: 0 5px 15px rgba(93, 36, 126, 0.4); /* Sombra más fuerte y profesional */
+    text-align: center; /* Asegura que la imagen y texto se centren */
+}
+/* Foto dentro de la tarjeta */
+.foto-identidad {
+    width: 150px; /* Aumentamos ligeramente el tamaño */
+    height: 150px;
+    border-radius: 50%; /* Esto la hace redonda */
+    border: 5px solid #ffffff; /* Borde más grueso de color blanco para contraste */
+    outline: 2px solid #9c6ca3; /* Un segundo borde delgado del color de tu marca */
+    object-fit: cover;
+    margin-bottom: 20px; /* Más espacio debajo */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Sombra para darle profundidad */
+}
+/* Descripción del estudiante */
+.descripcion {
+font-size: 18px;
+color: #a923a3;
+line-height: 1.5;
+}
+#productos {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Centrar tabla */
+#productos table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+#productos table th,
+#productos table td {
+    padding: 8px;
+    border: 1px solid #0c0449;
+}
+
+/* Centrar lista con ítems alineados a la izquierda */
+#productos ol {
+    display: inline-block;
+    text-align: left;
+    margin-top: 10px;
+}

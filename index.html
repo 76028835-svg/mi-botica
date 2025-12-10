@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>botica vida plena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">botica bienestar</div>
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">medicamentos</a>
+      <a href="#productos">Catálogo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1>Bienvenido a la botica</h1>
+    <p>se ofrese: Venta de medicamentos, productos de cuidado personal.</p>
+    <button id="hero-btn">ver porductos o contactanos</button>
+  </section>
+
+  <section id="servicios" class="servicios">
+    <h2>nuestros productos destacados</h2>
+    <div class="cards-container">
+      <div class="card">
+        <h3>medicamentos de venta libre</h3>
+        <p>alivio rapido para dolores, resfrios y malestares comunes.</p>
+        <img src="img1.jpg">
+      </div>
+      <div class="card">  
+        <h3>productos de cuidado personal</h3>
+        <p>cremas, vitaminas, suplementos y articulos de higiene.</p>
+        <img src="img2.jpg">
+      </div>
+      <div class="card">
+        <h3>asesoria farmaceutica personalizada</h3>
+        <p>recibe orientacion profecional.</p>
+        <img src="img4.jpj.jpg">
+      </div>
+    </div>
+  </section>
+  <section id="video-demo" class="video-container">
+    <h2>Conoce Nuestra Botica en Video</h2>
+    <div class="video-control">
+        <video controls width="100%" >
+            <source src="promo.mp4.mp4" type="video/mp4">
+            <source src="videos/video_promo.webm" type="video/webm"> 
+            Tu navegador no soporta el elemento de video.
+        </video>
+        <p>Video de demostración de nuestros servicios y local.</p>
+    </div>
+<section id="productos">
+    <h2>📦 Catálogo Principal y Precios</h2>
+    
+    <h3>📝 Medicamentos y Productos Esenciales</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Categoría</th>
+                <th>Producto Genérico</th>
+                <th>Presentación</th>
+                <th>Precio (Soles)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dolor y Fiebre</td>
+                <td>Paracetamol</td>
+                <td>Tabletas x 10</td>
+                <td>5.00</td>
+            </tr>
+            <tr>
+                <td>Antiinflamatorios</td>
+                <td>Ibuprofeno</td>
+                <td>Jarabe 100 ml</td>
+                <td>12.50</td>
+            </tr>
+            <tr>
+                <td>Gripe y Tos</td>
+                <td>Amoxicilina</td>
+                <td>Cápsulas x 15</td>
+                <td>18.90</td>
+            </tr>
+            <tr>
+                <td>Cuidado Digestivo</td>
+                <td>Omeprazol</td>
+                <td>Tabletas x 7</td>
+                <td>8.50</td>
+            </tr>
+            <tr>
+                <td>Vitaminas</td>
+                <td>Vitamina C</td>
+                <td>Efervescente x 20</td>
+                <td>25.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Otras Categorías Disponibles</h3>
+
+    <ol>
+        <li>Cuidado del Bebé y Maternidad.</li>
+        <li>Primeros Auxilios y Curación.</li>
+        <li>Dermatología y Cuidado de la Piel.</li>
+        <li>Nutrición y Suplementos Deportivos.</li>
+    </ol>
+
+    <hr>
+</section>
+  <section id="marca-personal">
+<h1 class="nombre">AMELIA BEATRIZ TINTAYA CHOQUE</h1>
+
+<h3 class="slogan">​"Cuidado experto y asesoría farmacéutica personalizada."
+</h3>
+<div class="card-identidad">
+<img src="img0.jpg" class="foto-identidad"
+alt="Foto del estudiante">
+<p class="descripcion">
+ Soy amelia beatriz, futuro Químico Farmacéutico (o Farmacéutico) y apasionado por el impacto de la tecnología en la salud. Actualmente, estudio en el instituto y mi meta profesional es transformar el cuidado farmacéutico. Busco ofrecer una botica que combine la atención humana y cercana con herramientas digitales innovadoras para asegurar que cada paciente reciba una medicación segura y un asesoramiento de alta calidad.
+</p>
+</div>
+</section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <form class="contact-form">
+     <label>tu nombre:<input type="text" placeholder="Tu nombre" /></label>
+      <label>Mensaje:<textarea placeholder="Escribe tu consulta"></textarea></label>
+     <button type="button" id="enviar-btn">pedidos a domicilio</button>
+    </form>
+    <p id="estado-envio" class="estado-envio"></p>
+  </section>
+
+  <footer class="main-footer">
+    <p>© 2025 Mi Marca - Todos los derechos reservados.</p>
+    <div class="audio-control">
+    <p>Escucha un mensaje de bienvenida:</p>
+    <audio controls>
+        <source src="bienvenida.mp3.mpeg" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
